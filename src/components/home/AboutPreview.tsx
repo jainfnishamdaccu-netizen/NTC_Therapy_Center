@@ -13,34 +13,33 @@ export default function AboutPreview() {
   return (
     <section className="section-padding overflow-hidden bg-[#f5effa]">
       <div className="container grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
-        <Reveal direction="right">
-          <div className="relative">
-            <div className="absolute -left-5 -top-5 h-32 w-32 rounded-full bg-[#ede5f7]" />
+        <div className="relative">
+          <div className="absolute -left-5 -top-5 h-32 w-32 rounded-full bg-[#ede5f7]" />
 
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[28px] shadow-xl shadow-purple-950/10">
-              <Image
-                src={clinicInfo.doctorImage.src}
-                alt={clinicInfo.doctorImage.alt}
-                fill
-                sizes="(max-width: 1023px) calc(100vw - 64px), (max-width: 1279px) calc((100vw - 144px) / 2), 568px"
-                className="object-cover object-top transition-transform duration-700 hover:scale-105"
-              />
-            </div>
-
-            <div className="pointer-events-none absolute -left-3 top-6 z-10 hidden sm:block">
-              <ClinicIcon3D name="yinyang" size="lg" float floatDelay={0.1} />
-            </div>
-
-            <div className="absolute -bottom-5 right-3 rounded-2xl border border-[#e7dced] bg-white p-5 shadow-xl shadow-purple-950/10 sm:right-6 sm:p-6">
-              <p className="text-2xl font-bold text-[#542580] sm:text-3xl">
-                {clinicInfo.practitioner.experienceLabel}
-              </p>
-              <p className="mt-1 text-xs font-medium text-[#655870] sm:text-sm">
-                {dict.home.experienceLabel}
-              </p>
-            </div>
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[28px] shadow-xl shadow-purple-950/10">
+            <Image
+              src={clinicInfo.doctorImage.src}
+              alt={clinicInfo.doctorImage.alt}
+              fill
+              quality={70}
+              sizes="(max-width: 1023px) calc(100vw - 32px), (max-width: 1279px) calc((100vw - 144px) / 2), 568px"
+              className="object-cover object-top transition-transform duration-700 hover:scale-105"
+            />
           </div>
-        </Reveal>
+
+          <div className="pointer-events-none absolute -left-3 top-6 z-10 hidden sm:block">
+            <ClinicIcon3D name="yinyang" size="lg" float floatDelay={0.1} />
+          </div>
+
+          <div className="absolute -bottom-5 right-3 rounded-2xl border border-[#e7dced] bg-white p-5 shadow-xl shadow-purple-950/10 sm:right-6 sm:p-6">
+            <p className="text-2xl font-bold text-[#542580] sm:text-3xl">
+              {clinicInfo.practitioner.experienceLabel}
+            </p>
+            <p className="mt-1 text-xs font-medium text-[#655870] sm:text-sm">
+              {dict.home.experienceLabel}
+            </p>
+          </div>
+        </div>
 
         <Reveal direction="left" delay={0.12}>
           <div>

@@ -89,6 +89,7 @@ export default function Hero() {
               src={activeSlide.image}
               alt={t(activeSlide.alt)}
               fill
+              quality={70}
               priority={current === 0}
               fetchPriority={current === 0 ? "high" : undefined}
               loading={current === 0 ? "eager" : "lazy"}

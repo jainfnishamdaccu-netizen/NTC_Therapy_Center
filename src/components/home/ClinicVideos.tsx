@@ -105,7 +105,7 @@ useEffect(() => {
           <video
             ref={videoRef}
             src={isVisible ? video.src : undefined}
-            poster={videoPoster}
+            poster={isVisible ? videoPoster : undefined}
             autoPlay={isVisible && !prefersReducedMotion}
             muted
             loop

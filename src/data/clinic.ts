@@ -1,4 +1,4 @@
-import type { LocalizedText, NavLink } from "@/types";
+﻿import type { LocalizedText, NavLink } from "@/types";
 
 export const clinicInfo = {
   name: "Nisha Acupuncture Clinic & NTC Therapy Centre",
@@ -69,7 +69,7 @@ export interface HeroSlide {
 export const heroSlides: HeroSlide[] = [
   {
     id: "atama-graduation",
-    image: "/images/banners/nisha-acupuncture-atama-graduation-banner.jpeg",
+    image: "/images/banners/webp/nisha-acupuncture-atama-graduation-banner.webp",
     alt: {
       en: "Dr. M. Jainfnisha with graduating ATAMA acupuncture students holding certificates in Madurai",
       ta: "மதுரையில் ATAMA அக்குபஞ்சர் பட்டமளிப்பு விழாவில் சான்றிதழ்களுடன் டாக்டர் எம். ஜைன்ஃப்நிஷா மற்றும் மாணவர்கள்",
@@ -89,7 +89,7 @@ export const heroSlides: HeroSlide[] = [
   },
   {
     id: "medical-camp",
-    image: "/images/banners/nisha-clinic-atama-free-medical-camp-madurai.jpeg",
+    image: "/images/banners/webp/nisha-clinic-atama-free-medical-camp-madurai.webp",
     alt: {
       en: "Nisha Clinic and NTC Therapy Centre team at an ATAMA Free Medical Camp in Madurai",
       ta: "மதுரை ATAMA இலவச மருத்துவ முகாமில் நிஷா கிளினிக் மற்றும் NTC சிகிச்சை மையக் குழு",
@@ -109,7 +109,7 @@ export const heroSlides: HeroSlide[] = [
   },
   {
     id: "atama-ceremony",
-    image: "/images/banners/atama-education-ceremony-madurai-banner.jpeg",
+    image: "/images/banners/webp/atama-education-ceremony-madurai-banner.webp",
     alt: {
       en: "Dr. M. Jainfnisha honoured at an ATAMA Education ceremony in Madurai",
       ta: "மதுரை ATAMA கல்வி விழாவில் டாக்டர் எம். ஜைன்ஃப்நிஷா கௌரவிக்கப்படும் நிகழ்வு",
@@ -129,7 +129,7 @@ export const heroSlides: HeroSlide[] = [
   },
   {
     id: "book-launch",
-    image: "/images/banners/atama-graduates-book-launch-madurai-banner.jpeg",
+    image: "/images/banners/webp/atama-graduates-book-launch-madurai-banner.webp",
     alt: {
       en: "ATAMA graduates displaying certificates and medals at a community book launch event",
       ta: "நூல் வெளியீட்டு விழாவில் சான்றிதழ்கள் மற்றும் பதக்கங்களுடன் ATAMA பட்டதாரிகள்",
@@ -223,3 +223,4 @@ export const clinicFaqs: ClinicFaqItem[] = [
     },
   },
 ];
+
