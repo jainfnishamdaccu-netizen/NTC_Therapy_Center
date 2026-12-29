@@ -5,6 +5,7 @@ import AboutPreview from "@/components/home/AboutPreview";
 import ClinicVideos from "@/components/home/ClinicVideos";
 import ServicesPreview from "@/components/home/ServicesPreview";
 import TrainingPreview from "@/components/home/TrainingPreview";
+import ConsultationSteps from "@/components/home/ConsultationSteps";
 import FaqSection from "@/components/shared/FaqSection";
 import HomeCTA from "@/components/home/HomeCTA";
 import { clinicFaqs, clinicInfo } from "@/data/clinic";
@@ -45,6 +46,7 @@ export default function HomePage() {
       <ClinicVideos />
       <ServicesPreview />
       <TrainingPreview />
+      <ConsultationSteps />
       <FaqSection />
       <HomeCTA />
     </>

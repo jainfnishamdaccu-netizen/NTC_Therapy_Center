@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import ContactContent from "@/components/contact/ContactContent";
 import BreadcrumbJsonLd from "@/components/shared/BreadcrumbJsonLd";
+import { clinicInfo } from "@/data/clinic";
+import { contactFaqs } from "@/data/pageExpansions";
 
 export const metadata: Metadata = {
   title: "Contact & Appointments Madurai",
@@ -11,6 +13,20 @@ export const metadata: Metadata = {
   },
 };
 
+const contactFaqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": `${clinicInfo.domain}/contact#faq`,
+  mainEntity: contactFaqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question.en,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer.en,
+    },
+  })),
+};
+
 export default function ContactPage() {
   return (
     <>
@@ -19,6 +35,10 @@ export default function ContactPage() {
           { name: "Home", path: "/" },
           { name: "Contact", path: "/contact" },
         ]}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactFaqSchema) }}
       />
       <ContactContent />
     </>

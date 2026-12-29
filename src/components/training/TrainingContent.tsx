@@ -4,6 +4,7 @@ import Image from "next/image";
 import { clinicInfo } from "@/data/clinic";
 import { courses, workshops } from "@/data/training";
 import { trainingComparisonRows, trainingFaqs } from "@/data/seoGuides";
+import { trainingEnquirySteps } from "@/data/pageExpansions";
 import { whatsappLinks } from "@/lib/whatsapp";
 import { useLanguage } from "@/components/shared/LanguageProvider";
 import Button from "@/components/ui/Button";
@@ -276,6 +277,46 @@ export default function TrainingContent() {
               </p>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      {/* Course Enquiry Process */}
+      <section className="section-padding bg-white">
+        <div className="container max-w-5xl">
+          <Reveal>
+            <SectionHeading
+              align="center"
+              eyebrow={language === "ta" ? "விசாரணை முறை" : "How to Enquire"}
+              title={
+                language === "ta"
+                  ? "பயிற்சிச் சேர்க்கைக்கான 4 படிகள்"
+                  : "Four Steps Before Enrolling"
+              }
+              description={
+                language === "ta"
+                  ? "பாடத்திட்டம், தகுதி, கட்டணம் மற்றும் சான்றிதழ் விவரங்களைத் தெளிவாக அறிந்துகொண்டு முடிவெடுங்கள்."
+                  : "Follow this simple process to confirm syllabus, eligibility, certificate details, and current rules directly with the centre."
+              }
+            />
+          </Reveal>
+
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {trainingEnquirySteps.map((item, index) => (
+              <Reveal key={item.step} delay={index * 0.06}>
+                <article className="flex h-full flex-col rounded-2xl border border-[#e7dced] bg-[#faf8fc] p-6">
+                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#ede5f7] text-sm font-bold text-[#542580]">
+                    {item.step}
+                  </span>
+                  <h3 className="mt-4 text-base font-bold text-[#35145e]">
+                    {t(item.title)}
+                  </h3>
+                  <p className="mt-2 flex-1 text-sm leading-6 text-[#655870]">
+                    {t(item.description)}
+                  </p>
+                </article>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

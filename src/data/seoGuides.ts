@@ -34,11 +34,11 @@ export const servicesGuides: GuideSection[] = [
     },
     paragraphs: [
       {
-        en: "When people compare acupuncture treatment centres in Madurai, Tamil Nadu, the first step is understanding the clinic's actual approach and practitioner background. Dr. M. Jainfnisha, M.D. (Acu), brings 18 years of experience and draws on TCM pulse diagnosis, Master Tung acupuncture, Korean Sa-Am four-needle technique, Dr. Richard Tan's Balance Method, Five Elements theory, and SuJok 6Ki therapy.",
+        en: "When comparing acupuncture treatment centres in Madurai, Tamil Nadu, visitors may want to understand the consultation process, practitioner background, and techniques offered. At Nisha Acupuncture Clinic & NTC Therapy Centre in Iyer Bungalow, Madurai, consultations include individual assessment and Traditional Chinese Medicine (TCM) pulse diagnosis. Dr. M. Jainfnisha, M.D. (Acu), has 18 years of experience and uses approaches including TCM pulse diagnosis, Master Tung acupuncture, Korean Sa-Am four-needle technique, Dr. Richard Tan's Balance Method, Five Elements theory, and SuJok 6Ki therapy.",
         ta: "மதுரையில் அக்குபஞ்சர் சிகிச்சை மையங்களைத் தேடும்போது, மையத்தின் அணுகுமுறை மற்றும் மருத்துவரின் அனுபவத்தை அறிந்துகொள்வது முக்கியம். 18 ஆண்டுகள் அனுபவம் கொண்ட டாக்டர் எம். ஜைன்ஃப்நிஷா, M.D. (Acu), TCM நாடி பரிசோதனை, மாஸ்டர் துங், கொரியன் சா-அம், பேலன்ஸ் மெத்தட், ஐம்பூத தத்துவம் மற்றும் சுஜோக் 6Ki முறைகளைப் பயன்படுத்துகிறார்.",
       },
       {
-        en: "Complementary therapies are intended to support general well-being and do not promise guaranteed cures or replace medical diagnosis, prescribed medication, or emergency care. Before attending, visitors are encouraged to share any current medications, health conditions, pregnancy status, or bleeding disorders.",
+        en: "Acupuncture and other complementary therapies may be considered as supportive wellness approaches, but individual experiences and outcomes vary. They are not guaranteed cures and should not replace medical diagnosis, prescribed medication, or emergency care. Before a session, visitors should discuss their health concerns, current medications, pregnancy status, bleeding disorders, and other relevant medical history with the practitioner. Anyone with a medical condition should consult an appropriately qualified healthcare professional to determine whether acupuncture is suitable.",
         ta: "துணை சிகிச்சைகள் பொதுவான நல்வாழ்வை ஆதரிப்பதற்கானவை மட்டுமே; அவை உத்தரவாதமான குணப்படுத்துதலை வழங்குவதில்லை அல்லது மருத்துவப் பரிசோதனை, மருந்துகள் மற்றும் அவசர சிகிச்சைக்கு மாற்று அல்ல. வருகைக்கு முன் உங்கள் தற்போதைய மருந்துகள் மற்றும் உடல்நிலை விவரங்களைத் தெரிவிப்பது அவசியம்.",
       },
     ],

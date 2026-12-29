@@ -4,12 +4,14 @@ import { useEffect, useState } from "react";
 
 import { clinicInfo } from "@/data/clinic";
 import { contactChecklist } from "@/data/seoGuides";
+import { contactFaqs } from "@/data/pageExpansions";
 import { whatsappLinks } from "@/lib/whatsapp";
 import { useLanguage } from "@/components/shared/LanguageProvider";
 import Button from "@/components/ui/Button";
 import ClinicIcon3D from "@/components/ui/ClinicIcon3D";
 import Reveal from "@/components/ui/Reveal";
 import SectionHeading from "@/components/ui/SectionHeading";
+import FaqAccordion from "@/components/shared/FaqAccordion";
 
 export default function ContactContent() {
   const { dict, t, language } = useLanguage();
@@ -367,6 +369,21 @@ export default function ContactContent() {
           </div>
         </div>
       </section>
+
+      <FaqAccordion
+        eyebrow={language === "ta" ? "தொடர்பு கேள்விகள்" : "Location & Booking FAQs"}
+        title={
+          language === "ta"
+            ? "நேரங்கள் மற்றும் முன்பதிவு பற்றிய கேள்விகள்"
+            : "Questions About Location, Hours & Booking"
+        }
+        description={
+          language === "ta"
+            ? "மதுரை ஐயர் பங்களா மைய அமைவிடம், நேரங்கள் மற்றும் வாட்ஸ்அப் முன்பதிவு குறித்த விவரங்கள்."
+            : "Quick factual answers before visiting Nisha Acupuncture Clinic & NTC Therapy Centre in Madurai."
+        }
+        faqs={contactFaqs}
+      />
     </div>
   );
 }

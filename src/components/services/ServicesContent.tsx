@@ -8,6 +8,7 @@ import {
   services,
 } from "@/data/services";
 import { servicesFaqs, servicesGuides } from "@/data/seoGuides";
+import { complementaryNotes } from "@/data/pageExpansions";
 import {
   expertiseIconMap,
   productIconMap,
@@ -452,6 +453,40 @@ export default function ServicesContent() {
               </article>
             </Reveal>
           ))}
+        </div>
+      </section>
+
+      {/* Additional Complementary Practices Overview */}
+      <section className="section-padding bg-white">
+        <div className="container max-w-5xl">
+          <Reveal>
+            <SectionHeading
+              eyebrow={dict.services.methodsEyebrow}
+              title="Moxibustion, Bach Flower, EFT & Herbal Care"
+              description={dict.services.disclaimerNote}
+            />
+          </Reveal>
+
+          <div className="mt-10 grid gap-5 sm:grid-cols-2">
+            {complementaryNotes.map((note, index) => (
+              <Reveal key={note.id} delay={(index % 2) * 0.06}>
+                <article
+                  id={note.id}
+                  className="h-full scroll-mt-28 rounded-2xl border border-[#e7dced] bg-[#faf8fc] p-6"
+                >
+                  <h3 className="text-lg font-bold text-[#35145e]">
+                    {t(note.title)}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-7 text-[#655870]">
+                    {t(note.summary)}
+                  </p>
+                  <p className="mt-3 border-t border-[#e7dced] pt-3 text-xs leading-6 text-[#542580]">
+                    {t(note.precaution)}
+                  </p>
+                </article>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

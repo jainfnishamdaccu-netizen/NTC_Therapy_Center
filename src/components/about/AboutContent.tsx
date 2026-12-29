@@ -3,12 +3,14 @@
 import Image from "next/image";
 import { clinicInfo } from "@/data/clinic";
 import { practitionerExpertise } from "@/data/services";
+import { aboutFaqs } from "@/data/pageExpansions";
 import { expertiseIconMap } from "@/data/iconMap";
 import { useLanguage } from "@/components/shared/LanguageProvider";
 import Button from "@/components/ui/Button";
 import ClinicIcon3D from "@/components/ui/ClinicIcon3D";
 import Reveal from "@/components/ui/Reveal";
 import SectionHeading from "@/components/ui/SectionHeading";
+import FaqAccordion from "@/components/shared/FaqAccordion";
 import CTASection from "@/components/shared/CTASection";
 
 export default function AboutContent() {
@@ -210,6 +212,21 @@ export default function AboutContent() {
           </Reveal>
         </div>
       </section>
+
+      <FaqAccordion
+        eyebrow={language === "ta" ? "அடிக்கடி கேட்கப்படும் கேள்விகள்" : "About FAQs"}
+        title={
+          language === "ta"
+            ? "மருத்துவர் மற்றும் அணுகுமுறை பற்றிய கேள்விகள்"
+            : "Questions About the Practitioner & Clinic"
+        }
+        description={
+          language === "ta"
+            ? "தகுதி, அனுபவம், முறைகள் மற்றும் ஆலோசனை குறித்த தெளிவான பதில்கள்."
+            : "Helpful answers about Dr. M. Jainfnisha's background, listed methods, and consultation expectations."
+        }
+        faqs={aboutFaqs}
+      />
 
       <CTASection
         eyebrow={dict.about.ctaEyebrow}
