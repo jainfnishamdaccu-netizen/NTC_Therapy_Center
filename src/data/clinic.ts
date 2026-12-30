@@ -1,4 +1,4 @@
-﻿import type { LocalizedText, NavLink } from "@/types";
+import type { LocalizedText, NavLink } from "@/types";
 
 export const clinicInfo = {
   name: "Nisha Acupuncture Clinic & NTC Therapy Centre",
@@ -49,6 +49,32 @@ export const clinicInfo = {
   },
 } as const;
 
+export const clinicOnlineProfiles = [
+  {
+    label: "Justdial – Acupuncture & Hijamah Training Centre",
+    href: "https://www.justdial.com/Madurai/Nisha-Acupunture-Hijamah-Training-Center-Clinic-Arasaradi/0452PX452-X452-170307150411-S8U7_BZDET/amp",
+  },
+  {
+    label: "Justdial – Acupuncture & Hijama Clinic",
+    href: "https://www.justdial.com/Madurai/Nisha-Acupuncher-Hijama-Clinic-Arasaradi-Eb-Colony/0452PX452-X452-260104123027-A7B9_BZDET",
+  },
+  {
+    label: "Madurai IDBF – Clinic & Training Institute",
+    href: "https://madurai.idbf.in/37794/nisha-acupuncture-clinic-training-institute-",
+  },
+  {
+    label: "Ummazo – Business Listing",
+    href: "https://ummazo.com/business.php?id=752",
+  },
+  {
+    label: "YouTube – Jainfnisha",
+    href: "https://m.youtube.com/@jainfnisha2108",
+  },
+  {
+    label: "Instagram – Nisha's Holistic Hub",
+    href: "https://www.instagram.com/nishas_holistic_hub/",
+  },
+] as const;
 export const navLinks: NavLink[] = [
   { href: "/", label: { en: "Home", ta: "முகப்பு" } },
   { href: "/about", label: { en: "About", ta: "எங்களை பற்றி" } },
@@ -223,4 +249,3 @@ export const clinicFaqs: ClinicFaqItem[] = [
     },
   },
 ];
-

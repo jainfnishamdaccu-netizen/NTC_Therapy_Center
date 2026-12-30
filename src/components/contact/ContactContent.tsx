@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-import { clinicInfo } from "@/data/clinic";
+import { clinicInfo, clinicOnlineProfiles } from "@/data/clinic";
 import { contactChecklist } from "@/data/seoGuides";
 import { contactFaqs } from "@/data/pageExpansions";
 import { whatsappLinks } from "@/lib/whatsapp";
@@ -165,7 +165,32 @@ export default function ContactContent() {
               </div>
             </Reveal>
 
-            <Reveal delay={0.18}>
+                        <Reveal delay={0.16}>
+              <div className="rounded-[24px] border border-[#e7dced] bg-white p-7 shadow-sm">
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#8055b5]">
+                  {language === "ta" ? "எங்கள் ஆன்லைன் பக்கங்கள்" : "Find Us Online"}
+                </p>
+                <p className="mt-2 text-sm leading-6 text-[#655870]">
+                  {language === "ta"
+                    ? "எங்கள் கிளினிக் மற்றும் பயிற்சி மையத்தின் ஆன்லைன் சுயவிவரங்களைப் பார்வையிடுங்கள்."
+                    : "Visit our clinic listings and official social media profiles."}
+                </p>
+                <nav className="mt-5 flex flex-col gap-3" aria-label={language === "ta" ? "ஆன்லைன் சுயவிவரங்கள்" : "Clinic online profiles"}>
+                  {clinicOnlineProfiles.map((profile) => (
+                    <a
+                      key={profile.href}
+                      href={profile.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-fit text-sm font-medium text-[#542580] underline-offset-4 transition-colors hover:text-[#35145e] hover:underline"
+                    >
+                      {profile.label} ↗
+                    </a>
+                  ))}
+                </nav>
+              </div>
+            </Reveal>
+<Reveal delay={0.18}>
               <div className="rounded-[24px] border border-[#e7dced] bg-[#f5effa] p-7 shadow-sm">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#8055b5]">
                   {language === "ta"
@@ -240,7 +265,7 @@ export default function ContactContent() {
                         name="patientName"
                         required
                         autoComplete="name"
-                        placeholder="Enter your full name"
+                        placeholder={language === "ta" ? "உங்கள் முழுப் பெயரை உள்ளிடவும்" : "Enter your full name"}
                         className="w-full rounded-xl border border-[#d9c6ef] bg-[#faf8fc] px-4 py-3 text-sm text-[#35145e] outline-none focus:border-[#8055b5] focus:ring-2 focus:ring-[#ede5f7]"
                       />
                     </div>
@@ -256,7 +281,7 @@ export default function ContactContent() {
                         required
                         autoComplete="tel"
                         pattern="[0-9+\s()-]{7,20}"
-                        placeholder="Enter your contact number"
+                        placeholder={language === "ta" ? "தொடர்பு எண்ணை உள்ளிடவும்" : "Enter your contact number"}
                         className="w-full rounded-xl border border-[#d9c6ef] bg-[#faf8fc] px-4 py-3 text-sm text-[#35145e] outline-none focus:border-[#8055b5] focus:ring-2 focus:ring-[#ede5f7]"
                       />
                     </div>
@@ -286,7 +311,7 @@ export default function ContactContent() {
                         defaultValue=""
                         className="w-full rounded-xl border border-[#d9c6ef] bg-[#faf8fc] px-4 py-3 text-sm text-[#35145e] outline-none focus:border-[#8055b5] focus:ring-2 focus:ring-[#ede5f7]"
                       >
-                        <option value="" disabled>Select a time</option>
+                        <option value="" disabled>{language === "ta" ? "நேரத்தைத் தேர்ந்தெடுக்கவும்" : "Select a time"}</option>
                         <option>10:00 AM – 12:00 PM</option>
                         <option>12:00 PM – 2:00 PM</option>
                         <option>2:00 PM – 4:00 PM</option>
@@ -304,7 +329,7 @@ export default function ContactContent() {
                         id="appointmentReason"
                         name="appointmentReason"
                         required
-                        placeholder="Consultation or therapy enquiry"
+                        placeholder={language === "ta" ? "ஆலோசனை அல்லது சிகிச்சை தொடர்பான விசாரணை" : "Consultation or therapy enquiry"}
                         className="w-full rounded-xl border border-[#d9c6ef] bg-[#faf8fc] px-4 py-3 text-sm text-[#35145e] outline-none focus:border-[#8055b5] focus:ring-2 focus:ring-[#ede5f7]"
                       />
                     </div>
@@ -317,7 +342,7 @@ export default function ContactContent() {
                         id="additionalMessage"
                         name="additionalMessage"
                         rows={3}
-                        placeholder="Optional details for the clinic"
+                        placeholder={language === "ta" ? "மருத்துவமனைக்கான கூடுதல் விவரங்கள் (விருப்பம்)" : "Optional details for the clinic"}
                         className="w-full resize-y rounded-xl border border-[#d9c6ef] bg-[#faf8fc] px-4 py-3 text-sm text-[#35145e] outline-none focus:border-[#8055b5] focus:ring-2 focus:ring-[#ede5f7]"
                       />
                     </div>

@@ -8,12 +8,12 @@ interface LanguageToggleProps {
 }
 
 export default function LanguageToggle({ className }: LanguageToggleProps) {
-  const { language, setLanguage } = useLanguage();
+  const { language, setLanguage, dict } = useLanguage();
 
   return (
     <div
       role="group"
-      aria-label="Language selection"
+      aria-label={dict.nav.languageSelection}
       className={cn(
         "inline-flex items-center rounded-full border border-[#e7dced] bg-[#f5effa] p-0.5 text-xs font-semibold",
         className

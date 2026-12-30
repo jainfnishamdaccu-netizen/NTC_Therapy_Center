@@ -260,21 +260,11 @@ export default function ClinicIcon3D({
   return (
     <motion.div
       aria-hidden="true"
-      animate={shouldFloat ? { y: [0, -6, 0], rotateZ: [0, 1.5, 0] } : undefined}
-      transition={
-        shouldFloat
-          ? {
-              duration: 5.5,
-              delay: floatDelay,
-              repeat: Infinity,
-              ease: "easeInOut",
-            }
-          : undefined
-      }
+      style={shouldFloat ? { animationDelay: `${floatDelay}s`, transformPerspective: 400 } : { transformPerspective: 400 }}
       whileHover={prefersReducedMotion ? undefined : { scale: 1.08, rotateY: 10 }}
-      style={{ transformPerspective: 400 }}
       className={cn(
         "relative inline-flex shrink-0 items-center justify-center border border-white/80 bg-gradient-to-br from-white via-[#f5effa] to-[#e6daf4] shadow-[0_8px_20px_-6px_rgba(84,37,128,0.28),inset_0_1px_1px_rgba(255,255,255,0.95)] backdrop-blur-sm",
+        shouldFloat && "clinic-float",
         sizeClasses[size],
         className
       )}

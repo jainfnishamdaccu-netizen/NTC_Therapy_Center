@@ -13,6 +13,7 @@ export const translations = {
       closeMenu: "Close navigation menu",
       mainNavLabel: "Main navigation",
       mobileNavLabel: "Mobile navigation",
+      languageSelection: "Language selection",
     },
     footer: {
       description:
@@ -164,6 +165,11 @@ export const translations = {
       productsCta: "Enquire About Products",
       disclaimerNote:
         "Note: Complementary therapies and wellness products are intended to support general well-being and do not replace medical diagnosis or prescribed treatment.",
+      therapyGuideEyebrow: "Therapy Centre Guide",
+      therapyGuideTitle: "Acupuncture & Holistic Therapy Centre in Madurai",
+      therapyGuideDescription:
+        "Learn about the therapies available at Nisha Acupuncture Clinic & NTC Therapy Centre, our consultation approach, and how to enquire about suitable services.",
+      complementaryOverviewTitle: "Moxibustion, Bach Flower, EFT & Herbal Care",
       ctaEyebrow: "Personalised Enquiries",
       ctaTitle: "Have questions about a therapy?",
       ctaDescription:
@@ -239,6 +245,7 @@ export const translations = {
       closeMenu: "வழிசெலுத்தல் பட்டியை மூடவும்",
       mainNavLabel: "முதன்மை வழிசெலுத்தல்",
       mobileNavLabel: "மொபைல் வழிசெலுத்தல்",
+      languageSelection: "மொழித் தேர்வு",
     },
     footer: {
       description:
@@ -390,6 +397,11 @@ export const translations = {
       productsCta: "தயாரிப்புகள் குறித்து விசாரிக்க",
       disclaimerNote:
         "குறிப்பு: துணை சிகிச்சைகள் மற்றும் நல்வாழ்வுத் தயாரிப்புகள் பொதுவான நல்வாழ்வை ஆதரிப்பதற்கானவை மட்டுமே; மருத்துவப் பரிசோதனை அல்லது பரிந்துரைக்கப்பட்ட சிகிச்சைக்கு மாற்று அல்ல.",
+      therapyGuideEyebrow: "சிகிச்சை மைய வழிகாட்டி",
+      therapyGuideTitle: "மதுரையில் அக்குபஞ்சர் & முழுமையான நல்வாழ்வு மையம்",
+      therapyGuideDescription:
+        "நிஷா அக்குபஞ்சர் கிளினிக் & NTC சிகிச்சை மையத்தில் உள்ள சிகிச்சைகள், ஆலோசனை அணுகுமுறை மற்றும் விசாரணை செய்வதற்கான வழிகளை அறிந்துகொள்ளுங்கள்.",
+      complementaryOverviewTitle: "மோக்ஸிபஸ்டியன், பாக் மலர், EFT & மூலிகை பராமரிப்பு",
       ctaEyebrow: "தனிப்பட்ட விசாரணைகள்",
       ctaTitle: "ஒரு சிகிச்சை குறித்து கேள்விகள் உள்ளதா?",
       ctaDescription:

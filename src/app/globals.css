@@ -201,7 +201,26 @@ img {
   }
 }
 
+@keyframes clinic-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.5deg);
+  }
+}
+
+.clinic-float {
+  animation: clinic-float 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .clinic-float {
+    animation: none;
+  }
+
   html {
     scroll-behavior: auto;
   }

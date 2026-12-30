@@ -237,9 +237,9 @@ export default function ServicesContent() {
         <div className="container">
           <Reveal>
             <SectionHeading
-              eyebrow="THERAPY CENTRE GUIDE"
-              title="Acupuncture & Holistic Therapy Centre in Madurai"
-              description="Learn about the therapies available at Nisha Acupuncture Clinic & NTC Therapy Centre, our consultation approach, and how to enquire about suitable services."
+              eyebrow={dict.services.therapyGuideEyebrow}
+              title={dict.services.therapyGuideTitle}
+              description={dict.services.therapyGuideDescription}
             />
           </Reveal>
 
@@ -462,7 +462,7 @@ export default function ServicesContent() {
           <Reveal>
             <SectionHeading
               eyebrow={dict.services.methodsEyebrow}
-              title="Moxibustion, Bach Flower, EFT & Herbal Care"
+              title={dict.services.complementaryOverviewTitle}
               description={dict.services.disclaimerNote}
             />
           </Reveal>

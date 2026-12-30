@@ -2,12 +2,12 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { clinicInfo, navLinks } from "@/data/clinic";
+import { clinicInfo, navLinks, clinicOnlineProfiles } from "@/data/clinic";
 import { whatsappLinks } from "@/lib/whatsapp";
 import { useLanguage } from "@/components/shared/LanguageProvider";
 
 export default function Footer() {
-  const { t, dict } = useLanguage();
+  const { t, dict, language } = useLanguage();
 
   return (
     <footer className="bg-[#251c30] text-white">
@@ -60,7 +60,24 @@ export default function Footer() {
               </Link>
             ))}
           </nav>
-        </div>
+                  <section className="mt-7">
+            <h3 className="text-sm font-semibold uppercase tracking-wider text-purple-200">
+              {language === "ta" ? "எங்கள் ஆன்லைன் பக்கங்கள்" : "Find Us Online"}
+            </h3>
+            <nav className="mt-4 flex flex-col gap-2.5" aria-label={language === "ta" ? "ஆன்லைன் பக்கங்கள்" : "Clinic online profiles"}>
+              {clinicOnlineProfiles.map((profile) => (
+                <a
+                  key={profile.href}
+                  href={profile.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-fit text-sm text-purple-100/80 transition-colors hover:text-white"
+                >
+                  {profile.label}
+                </a>
+              ))}
+            </nav>
+          </section></div>
 
         <div>
           <h3 className="text-sm font-semibold uppercase tracking-wider text-purple-200">

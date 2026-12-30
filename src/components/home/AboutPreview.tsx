@@ -21,8 +21,8 @@ export default function AboutPreview() {
               src={clinicInfo.doctorImage.src}
               alt={clinicInfo.doctorImage.alt}
               fill
-              quality={70}
-              sizes="(max-width: 1023px) calc(100vw - 32px), (max-width: 1279px) calc((100vw - 144px) / 2), 568px"
+              quality={65}
+              sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(100vw - 48px), 568px"
               className="object-cover object-top transition-transform duration-700 hover:scale-105"
             />
           </div>

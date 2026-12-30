@@ -11,7 +11,7 @@ import ClinicIcon3D from "@/components/ui/ClinicIcon3D";
 const SLIDE_INTERVAL_MS = 5000;
 
 export default function Hero() {
-  const { t, dict } = useLanguage();
+  const { t, dict, language } = useLanguage();
   const prefersReducedMotion = useReducedMotion();
   const [current, setCurrent] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
@@ -67,7 +67,7 @@ export default function Hero() {
   return (
     <section
       aria-roledescription="carousel"
-      aria-label="Clinic highlights slider"
+      aria-label={language === "ta" ? "மருத்துவமனை சிறப்பம்சங்கள்" : "Clinic highlights slider"}
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onFocusCapture={() => setIsPaused(true)}
@@ -152,7 +152,7 @@ export default function Hero() {
               </div>
               <div>
                 <strong className="block text-lg font-bold lg:text-2xl">
-                  10 AM–10 PM
+                  10 AMâ€“10 PM
                 </strong>
                 <span className="mt-0.5 block text-xs text-white/80 lg:text-sm">
                   {dict.home.statDaysLabel}
@@ -175,7 +175,7 @@ export default function Hero() {
               setIsPaused(true);
               prevSlide();
             }}
-            aria-label="Previous slide"
+            aria-label={language === "ta" ? "முந்தைய ஸ்லைடு" : "Previous slide"}
             className="pointer-events-auto flex h-11 w-11 items-center justify-center rounded-full border border-white/30 bg-[#241333]/55 text-white backdrop-blur-md transition hover:bg-[#542580] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -189,7 +189,7 @@ export default function Hero() {
               setIsPaused(true);
               nextSlide();
             }}
-            aria-label="Next slide"
+            aria-label={language === "ta" ? "அடுத்த ஸ்லைடு" : "Next slide"}
             className="pointer-events-auto flex h-11 w-11 items-center justify-center rounded-full border border-white/30 bg-[#241333]/55 text-white backdrop-blur-md transition hover:bg-[#542580] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -206,7 +206,7 @@ export default function Hero() {
               setIsPaused(true);
               prevSlide();
             }}
-            aria-label="Previous slide"
+            aria-label={language === "ta" ? "முந்தைய ஸ்லைடு" : "Previous slide"}
             className="flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-[#241333]/60 text-white backdrop-blur-sm sm:hidden"
           >
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -223,7 +223,7 @@ export default function Hero() {
                   setIsPaused(true);
                   goTo(index);
                 }}
-                aria-label={`Go to slide ${index + 1}`}
+                aria-label={language === "ta" ? `ஸ்லைடு ${index + 1} க்குச் செல்லவும்` : `Go to slide ${index + 1}`}
                 aria-current={current === index ? "true" : undefined}
                 className="group grid h-6 w-6 shrink-0 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
@@ -245,7 +245,7 @@ export default function Hero() {
               setIsPaused(true);
               nextSlide();
             }}
-            aria-label="Next slide"
+            aria-label={language === "ta" ? "அடுத்த ஸ்லைடு" : "Next slide"}
             className="flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-[#241333]/60 text-white backdrop-blur-sm sm:hidden"
           >
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

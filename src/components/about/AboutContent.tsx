@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { clinicInfo } from "@/data/clinic";
+import { clinicInfo, clinicOnlineProfiles } from "@/data/clinic";
 import { practitionerExpertise } from "@/data/services";
 import { aboutFaqs } from "@/data/pageExpansions";
 import { expertiseIconMap } from "@/data/iconMap";
@@ -207,6 +207,42 @@ export default function AboutContent() {
                 <Button href="/contact" variant="primary">
                   {dict.about.ctaSecondary}
                 </Button>
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+            {/* Clinic Social Media */}
+      <section className="section-padding bg-[#f5effa]">
+        <div className="container max-w-4xl">
+          <Reveal>
+            <div className="rounded-[28px] border border-[#e7dced] bg-white p-7 shadow-sm sm:p-10">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#8055b5]">
+                {language === "ta" ? "சமூக ஊடகங்கள்" : "Connect With Us"}
+              </p>
+              <h2 className="mt-3 text-2xl font-bold text-[#35145e] sm:text-3xl">
+                {language === "ta" ? "எங்கள் YouTube மற்றும் Instagram பக்கங்கள்" : "Follow Our YouTube & Instagram"}
+              </h2>
+              <p className="mt-4 text-sm leading-7 text-[#655870] sm:text-base">
+                {language === "ta"
+                  ? "மருத்துவமனை, பயிற்சி மற்றும் முழுமையான நலவாழ்வு தொடர்பான தகவல்களுக்கு எங்கள் சமூக ஊடகப் பக்கங்களைப் பார்வையிடுங்கள்."
+                  : "Visit our social media pages for clinic updates, training information, and holistic wellness content."}
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                {clinicOnlineProfiles
+                  .filter((profile) => profile.href.includes("youtube.com") || profile.href.includes("instagram.com"))
+                  .map((profile) => (
+                    <a
+                      key={profile.href}
+                      href={profile.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center rounded-full bg-[#542580] px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#35145e]"
+                    >
+                      {profile.label}
+                    </a>
+                  ))}
               </div>
             </div>
           </Reveal>
