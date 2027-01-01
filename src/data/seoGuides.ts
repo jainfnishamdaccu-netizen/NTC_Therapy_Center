@@ -34,7 +34,7 @@ export const servicesGuides: GuideSection[] = [
     },
     paragraphs: [
       {
-        en: "When comparing acupuncture treatment centres in Madurai, Tamil Nadu, visitors may want to understand the consultation process, practitioner background, and techniques offered. At Nisha Acupuncture Clinic & NTC Therapy Centre in Iyer Bungalow, Madurai, consultations include individual assessment and Traditional Chinese Medicine (TCM) pulse diagnosis. Dr. M. Jainfnisha, M.D. (Acu), has 18 years of experience and uses approaches including TCM pulse diagnosis, Master Tung acupuncture, Korean Sa-Am four-needle technique, Dr. Richard Tan's Balance Method, Five Elements theory, and SuJok 6Ki therapy.",
+        en: "When comparing acupuncture treatment centres in Madurai, Tamil Nadu, visitors may want to understand the consultation process, practitioner background, and techniques offered. At Nisha Acupuncture Clinic & NTC Therapy Centre in Iyyer Bungalow, Madurai, consultations include individual assessment and Traditional Chinese Medicine (TCM) pulse diagnosis. Dr. M. Jainfnisha, M.D. (Acu), has 18 years of experience and uses approaches including TCM pulse diagnosis, Master Tung acupuncture, Korean Sa-Am four-needle technique, Dr. Richard Tan's Balance Method, Five Elements theory, and SuJok 6Ki therapy.",
         ta: "மதுரையில் அக்குபஞ்சர் சிகிச்சை மையங்களைத் தேடும்போது, மையத்தின் அணுகுமுறை மற்றும் மருத்துவரின் அனுபவத்தை அறிந்துகொள்வது முக்கியம். 18 ஆண்டுகள் அனுபவம் கொண்ட டாக்டர் எம். ஜைன்ஃப்நிஷா, M.D. (Acu), TCM நாடி பரிசோதனை, மாஸ்டர் துங், கொரியன் சா-அம், பேலன்ஸ் மெத்தட், ஐம்பூத தத்துவம் மற்றும் சுஜோக் 6Ki முறைகளைப் பயன்படுத்துகிறார்.",
       },
       {
@@ -81,7 +81,7 @@ export const servicesGuides: GuideSection[] = [
     },
     paragraphs: [
       {
-        en: "At Nisha Acupuncture Clinic & NTC Therapy Centre in Iyer Bungalow, Madurai, visitors can enquire about both wet and dry cupping therapy as complementary services. Traditional cupping tools may include glass, silicone, bamboo, and fire cupping methods, chosen based on individual consultation and comfort.",
+        en: "At Nisha Acupuncture Clinic & NTC Therapy Centre in Iyyer Bungalow, Madurai, visitors can enquire about both wet and dry cupping therapy as complementary services. Traditional cupping tools may include glass, silicone, bamboo, and fire cupping methods, chosen based on individual consultation and comfort.",
         ta: "மதுரை ஐயர் பங்களாவில் உள்ள நிஷா அக்குபஞ்சர் கிளினிக் & NTC சிகிச்சை மையத்தில் ஈர மற்றும் உலர் கப்பிங் சிகிச்சை குறித்து விசாரிக்கலாம். தனிப்பட்ட ஆலோசனை மற்றும் வசதிக்கு ஏற்ப கண்ணாடி, சிலிகான், மூங்கில் மற்றும் நெருப்பு கப்பிங் முறைகள் பயன்படுத்தப்படலாம்.",
       },
       {
@@ -283,7 +283,7 @@ export const contactChecklist: LocalizedText[] = [
     ta: "முன்பதிவு விசாரணையின்போது உடல்நிலை, மருந்துகள், ஒவ்வாமை அல்லது கர்ப்ப விவரங்களைத் தெரிவிக்கவும்.",
   },
   {
-    en: "Confirm the landmark: Iyer Bungalow, near 12 O'Clock Biryani Shop, Madurai, Tamil Nadu.",
-    ta: "அடையாளத்தை உறுதிப்படுத்தவும்: ஐயர் பங்களா, 12 O'Clock பிரியாணி கடை அருகில், மதுரை, தமிழ்நாடு.",
+    en: "Confirm the landmark: Iyyer Bungalow, near EB Colony Main Road, S.S. Colony, Arasaradi, Madurai, Tamil Nadu.",
+    ta: "அடையாளத்தை உறுதிப்படுத்தவும்: ஐயர் பங்களா, EB காலனி மெயின் ரோடு, எஸ்.எஸ். காலனி, அரசரடி, மதுரை, தமிழ்நாடு.",
   },
 ];

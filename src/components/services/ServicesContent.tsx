@@ -232,7 +232,7 @@ export default function ServicesContent() {
           </div>
         </div>
       </section>
-            {/* Madurai Therapy Centre Information */}
+      {/* Madurai Therapy Centre Information */}
       <section className="section-padding bg-[#faf8fc]">
         <div className="container">
           <Reveal>
@@ -251,7 +251,7 @@ export default function ServicesContent() {
 
               <p className="mt-4 text-sm leading-7 text-[#655870]">
                 Nisha Acupuncture Clinic & NTC Therapy Centre is located in
-                Iyer Bungalow, Madurai, Tamil Nadu. The clinic offers
+                Iyyer Bungalow, Madurai, Tamil Nadu. The clinic offers
                 traditional acupuncture approaches, individual consultation
                 and complementary wellness services. Acupuncture sessions
                 may incorporate traditional diagnostic approaches such as

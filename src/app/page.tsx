@@ -15,7 +15,7 @@ import { clinicFaqs, clinicInfo } from "@/data/clinic";
 export const metadata: Metadata = {
   title: "Acupuncture Clinic in Madurai",
   description:
-    "Visit Nisha Acupuncture Clinic & NTC Therapy Centre in Iyer Bungalow, Madurai. Explore acupuncture, cupping, complementary therapies and training. Call +91 96884 18786.",
+    "Visit Nisha Acupuncture Clinic & NTC Therapy Centre in Iyyer Bungalow, Madurai. Explore acupuncture, cupping, complementary therapies and training. Call +91 96884 18786.",
   alternates: {
     canonical: "/",
   },

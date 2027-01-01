@@ -30,17 +30,17 @@ export const clinicInfo = {
     whatsappBase: "https://wa.me/919688418786",
   },
   location: {
-    area: "Iyer Bungalow",
+    area: "Iyyer Bungalow",
     city: "Madurai",
     state: "Tamil Nadu",
     country: "India",
-    landmark: "Near 12 O'Clock Biryani Shop",
+    landmark: "EB Colony Main Road, S.S. Colony, Arasaradi",
     fullAddress:
-      "Iyer Bungalow, Near 12 O'Clock Biryani Shop, Madurai, Tamil Nadu, India",
+      "Iyyer Bungalow, EB Colony Main Road, S.S. Colony, Arasaradi, Madurai, Tamil Nadu 625017, India",
     mapsSearchUrl:
-      "https://www.google.com/maps/search/?api=1&query=Iyer+Bungalow+12+O'Clock+Biryani+Shop+Madurai+Tamil+Nadu",
+      "https://maps.app.goo.gl/rCKaxQebY2R1KEiz6",
     mapsEmbedUrl:
-      "https://www.google.com/maps?q=Iyer+Bungalow,+Madurai,+Tamil+Nadu&output=embed",
+      "https://www.google.com/maps?q=9.9667348,78.1354478&output=embed",
   },
   hours: {
     daily: "10:00 AM – 10:00 PM",
@@ -101,7 +101,7 @@ export const heroSlides: HeroSlide[] = [
       ta: "மதுரையில் ATAMA அக்குபஞ்சர் பட்டமளிப்பு விழாவில் சான்றிதழ்களுடன் டாக்டர் எம். ஜைன்ஃப்நிஷா மற்றும் மாணவர்கள்",
     },
     eyebrow: {
-      en: "Iyer Bungalow · Madurai",
+      en: "Iyyer Bungalow · Madurai",
       ta: "ஐயர் பங்களா · மதுரை",
     },
     heading: {
@@ -189,8 +189,8 @@ export const clinicFaqs: ClinicFaqItem[] = [
       ta: "மதுரையில் நிஷா அக்குபஞ்சர் கிளினிக் எங்கே அமைந்துள்ளது?",
     },
     answer: {
-      en: "Nisha Acupuncture Clinic & NTC Therapy Centre is located at Iyer Bungalow, near 12 O'Clock Biryani Shop, Madurai, Tamil Nadu.",
-      ta: "நிஷா அக்குபஞ்சர் கிளினிக் & NTC சிகிச்சை மையம் மதுரை ஐயர் பங்களாவில், 12 O'Clock பிரியாணி கடை அருகில் அமைந்துள்ளது.",
+      en: "Nisha Acupuncture Clinic & NTC Therapy Centre is located at Iyyer Bungalow, near EB Colony Main Road, S.S. Colony, Arasaradi, Madurai, Tamil Nadu.",
+      ta: "நிஷா அக்குபஞ்சர் கிளினிக் & NTC சிகிச்சை மையம் மதுரை ஐயர் பங்களாவில், EB காலனி மெயின் ரோடு, எஸ்.எஸ். காலனி, அரசரடி அமைந்துள்ளது.",
     },
   },
   {

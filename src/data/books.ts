@@ -29,8 +29,8 @@ export const booksSectionCopy = {
     ta: "நூல் வெளியீடுகள் · தமிழ் நூல்கள்",
   },
   title: {
-    en: "Books by Dr. Zainab Nisha",
-    ta: "டாக்டர் ஜைனப் நிஷா எழுதிய நூல்கள்",
+    en: "Books by Dr. M. Jainfnisha",
+    ta: "டாக்டர் எம். ஜைன்ஃப்நிஷா எழுதிய நூல்கள்",
   },
   description: {
     en: "Educational Tamil books exploring traditional Hijama cupping therapy, naturopathy, acupuncture, and holistic wellness principles.",
@@ -53,8 +53,8 @@ export const booksSectionCopy = {
     ta: "நூல்கள் பகுதிக்குத் திரும்ப",
   },
   otherBookLabel: {
-    en: "Also by Dr. Zainab Nisha",
-    ta: "டாக்டர் ஜைனப் நிஷாவின் மற்றொரு நூல்",
+    en: "Also by Dr. M. Jainfnisha",
+    ta: "டாக்டர் எம். ஜைன்ஃப்நிஷாவின் மற்றொரு நூல்",
   },
   authorLabel: {
     en: "Author",
@@ -77,8 +77,8 @@ export const books: BookItem[] = [
     tamilTitle: "ஹிஜாமா (குருதி உறிஞ்சி எடுத்தல்)",
     englishTitle: "Hijama Cupping Therapy – First Time in Tamil",
     author: {
-      en: "Dr. Zainab Nisha, MD. (Acu)",
-      ta: "மருத்துவர் ஜெய்னஃப் நிஷா, MD. Acu",
+      en: "Dr. M. Jainfnisha, M.D. (Acu)",
+      ta: "டாக்டர் எம். ஜைன்ஃப்நிஷா, M.D. (Acu)",
     },
     badge: {
       en: "First Time in Tamil",
@@ -94,8 +94,8 @@ export const books: BookItem[] = [
         ta: "பாரம்பரிய முழுமையான நல்வாழ்வு அறிவியலான ஹிஜாமா (குருதி உறிஞ்சி எடுத்தல்) கப்பிங் சிகிச்சையைத் தெளிவான தமிழில் அறிந்துகொள்ளுங்கள்.",
       },
       {
-        en: "Written by experienced acupuncture physician Dr. Zainab Nisha, MD. Acu, this book introduces traditional cupping therapy concepts in an accessible and informative way.",
-        ta: "அனுபவம் வாய்ந்த அக்குபஞ்சர் மருத்துவர் ஜெய்னஃப் நிஷா, MD. Acu அவர்கள் எழுதிய இந்த நூல், பாரம்பரிய கப்பிங் சிகிச்சைக் கோட்பாடுகளை எளிமையாகவும் பயனுள்ள முறையிலும் அறிமுகப்படுத்துகிறது.",
+        en: "Written by experienced acupuncture physician Dr. M. Jainfnisha, M.D. (Acu), this book introduces traditional cupping therapy concepts in an accessible and informative way.",
+        ta: "அனுபவம் வாய்ந்த அக்குபஞ்சர் மருத்துவர் டாக்டர் எம். ஜைன்ஃப்நிஷா, M.D. (Acu) அவர்கள் எழுதிய இந்த நூல், பாரம்பரிய கப்பிங் சிகிச்சைக் கோட்பாடுகளை எளிமையாகவும் பயனுள்ள முறையிலும் அறிமுகப்படுத்துகிறது.",
       },
       {
         en: "Designed for holistic health practitioners, acupuncture students, alternative therapy learners, and readers interested in traditional wellness practices.",
@@ -120,21 +120,21 @@ export const books: BookItem[] = [
         ta: "மாற்று சிகிச்சை கற்போர் மற்றும் பயிற்சியாளர்களுக்குப் பயனுள்ள கல்வி ஆதாரம்.",
       },
     ],
-    seoTitle: "Hijama Cupping Therapy Book in Tamil | Dr. Zainab Nisha",
+    seoTitle: "Hijama Cupping Therapy Book in Tamil | Dr. M. Jainfnisha",
     priceDisplay: {
       en: "₹120",
       ta: "₹120",
     },
     seoDescription:
-      "Explore Hijama (குருதி உறிஞ்சி எடுத்தல்) in Tamil. Written by Dr. Zainab Nisha, MD. Acu, an educational guide to traditional cupping therapy.",
+      "Explore Hijama (குருதி உறிஞ்சி எடுத்தல்) in Tamil. Written by Dr. M. Jainfnisha, M.D. (Acu), an educational guide to traditional cupping therapy.",
     whatsappTitle:
       "Hijama Cupping Therapy – First Time in Tamil (ஹிஜாமா: குருதி உறிஞ்சி எடுத்தல்)",
     images: [
       {
         src: "/images/books/webp/hijama-tamil-book-front-cover-dr-zainab-nisha.webp",
         alt: {
-          en: "Front cover of the Tamil Hijama book by Dr. Zainab Nisha, MD. Acu.",
-          ta: "மருத்துவர் ஜெய்னஃப் நிஷா, MD. Acu எழுதிய தமிழ் ஹிஜாமா நூலின் முன் அட்டை.",
+          en: "Front cover of the Tamil Hijama book by Dr. M. Jainfnisha, M.D. (Acu).",
+          ta: "டாக்டர் எம். ஜைன்ஃப்நிஷா, M.D. (Acu) எழுதிய தமிழ் ஹிஜாமா நூலின் முன் அட்டை.",
         },
       },
       {
@@ -163,8 +163,8 @@ export const books: BookItem[] = [
       ta: "இயற்கை மருத்துவம், அக்குபஞ்சர் மற்றும் வாழ்வியல் ரகசியங்கள்",
     },
     author: {
-      en: "Dr. M. Zainab Nisha, M.D. (Acu)",
-      ta: "டாக்டர் எம். ஜைனப் நிஷா, எம்.டி. (அக்கு)",
+      en: "Dr. M. Jainfnisha, M.D. (Acu)",
+      ta: "டாக்டர் எம். ஜைன்ஃப்நிஷா, M.D. (Acu)",
     },
     badge: {
       en: "Naturopathy & Acupuncture",
@@ -180,8 +180,8 @@ export const books: BookItem[] = [
         ta: "இயற்கை மருத்துவம், அக்குபஞ்சர் மற்றும் வாழ்வியல் ஞானத்தின் வழியே அன்றாட உப்புடன் தொடர்புடைய பாரம்பரிய நல்வாழ்வுக் கண்ணோட்டங்களையும் சிகிச்சை அறிவையும் அறிந்துகொள்ளுங்கள்.",
       },
       {
-        en: "In this Tamil book, Dr. M. Zainab Nisha, M.D. (Acu), introduces readers to holistic wellness concepts and traditional natural-health knowledge.",
-        ta: "இந்தத் தமிழ் நூலில், டாக்டர் எம். ஜைனப் நிஷா, எம்.டி. (அக்கு) அவர்கள் முழுமையான நல்வாழ்வுக் கோட்பாடுகளையும் பாரம்பரிய இயற்கை நல அறிவையும் வாசகர்களுக்கு அறிமுகப்படுத்துகிறார்.",
+        en: "In this Tamil book, Dr. M. Jainfnisha, M.D. (Acu), introduces readers to holistic wellness concepts and traditional natural-health knowledge.",
+        ta: "இந்தத் தமிழ் நூலில், டாக்டர் எம். ஜைன்ஃப்நிஷா, M.D. (Acu) அவர்கள் முழுமையான நல்வாழ்வுக் கோட்பாடுகளையும் பாரம்பரிய இயற்கை நல அறிவையும் வாசகர்களுக்கு அறிமுகப்படுத்துகிறார்.",
       },
       {
         en: "The book brings together perspectives on naturopathy, acupuncture, traditional elemental principles, and lifestyle practices in an accessible format for Tamil readers.",
@@ -210,17 +210,17 @@ export const books: BookItem[] = [
         ta: "நல்வாழ்வு கற்போர் மற்றும் பொது வாசகர்களுக்கான கல்வி சார்ந்த தமிழ் நூல்.",
       },
     ],
-    seoTitle: "Salt: The Hidden Healer (உப்பு) Tamil Book | Dr. Zainab Nisha",
+    seoTitle: "Salt: The Hidden Healer (உப்பு) Tamil Book | Dr. M. Jainfnisha",
     seoDescription:
-      "Discover Salt: The Hidden Healer (உப்பு: மறைந்திருக்கும் இயற்கை சிகிச்சை ஆற்றல்) by Dr. M. Zainab Nisha, M.D. (Acu), a Tamil guide to naturopathy and acupuncture.",
+      "Discover Salt: The Hidden Healer (உப்பு: மறைந்திருக்கும் இயற்கை சிகிச்சை ஆற்றல்) by Dr. M. Jainfnisha, M.D. (Acu), a Tamil guide to naturopathy and acupuncture.",
     whatsappTitle:
       "Salt: The Hidden Healer (உப்பு: மறைந்திருக்கும் இயற்கை சிகிச்சை ஆற்றல்)",
     images: [
       {
         src: "/images/books/webp/salt-the-hidden-healer-uppu-tamil-book-front-cover.webp",
         alt: {
-          en: "Front cover of Salt: The Hidden Healer by Dr. M. Zainab Nisha.",
-          ta: "டாக்டர் எம். ஜைனப் நிஷா எழுதிய உப்பு: மறைந்திருக்கும் இயற்கை சிகிச்சை ஆற்றல் நூலின் முன் அட்டை.",
+          en: "Front cover of Salt: The Hidden Healer by Dr. M. Jainfnisha.",
+          ta: "டாக்டர் எம். ஜைன்ஃப்நிஷா எழுதிய உப்பு: மறைந்திருக்கும் இயற்கை சிகிச்சை ஆற்றல் நூலின் முன் அட்டை.",
         },
       },
       {

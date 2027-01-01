@@ -98,11 +98,7 @@ export default function Footer() {
             {dict.footer.visitClinic}
           </h3>
           <address className="mt-4 space-y-2.5 text-sm not-italic leading-6 text-purple-100/80">
-            <p>
-              {clinicInfo.location.area}, {clinicInfo.location.city},{" "}
-              {clinicInfo.location.state}
-            </p>
-            <p>{clinicInfo.location.landmark}</p>
+            <p>{clinicInfo.location.fullAddress}</p>
             <p>
               <a
                 href={clinicInfo.contact.phoneHref}
@@ -127,7 +123,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container flex flex-col gap-3 py-5 text-xs text-purple-100/65 md:flex-row md:items-center md:justify-between">
           <p>
-            © 2026 {clinicInfo.name}. {dict.footer.rightsReserved}
+            © 2027 {clinicInfo.name}. {dict.footer.rightsReserved}
           </p>
           <p className="max-w-xl text-purple-100/60 md:text-right">
             {dict.footer.disclaimer}

@@ -72,55 +72,55 @@ export const complementaryNotes: Array<{
   summary: LocalizedText;
   precaution: LocalizedText;
 }> = [
-  {
-    id: "moxibustion-note",
-    title: { en: "Moxibustion", ta: "மோக்ஸிபஸ்டியன்" },
-    summary: {
-      en: "A traditional warming technique sometimes paired with acupuncture consultations to support comfort and relaxation.",
-      ta: "ஆறுதல் மற்றும் தளர்வை ஆதரிக்க அக்குபஞ்சர் ஆலோசனையுடன் இணைத்துப் பயன்படுத்தப்படும் பாரம்பரிய வெப்ப நுட்பம்.",
+    {
+      id: "moxibustion-note",
+      title: { en: "Moxibustion", ta: "மோக்ஸிபஸ்டியன்" },
+      summary: {
+        en: "A traditional warming technique sometimes paired with acupuncture consultations to support comfort and relaxation.",
+        ta: "ஆறுதல் மற்றும் தளர்வை ஆதரிக்க அக்குபஞ்சர் ஆலோசனையுடன் இணைத்துப் பயன்படுத்தப்படும் பாரம்பரிய வெப்ப நுட்பம்.",
+      },
+      precaution: {
+        en: "Confirm skin sensitivity, heat tolerance, and respiratory comfort with the practitioner before a session.",
+        ta: "அமர்வுக்கு முன் தோல் உணர்திறன் மற்றும் வெப்பத் தாங்கும் தன்மையைப் பற்றி மருத்துவரிடம் தெரிவியுங்கள்.",
+      },
     },
-    precaution: {
-      en: "Confirm skin sensitivity, heat tolerance, and respiratory comfort with the practitioner before a session.",
-      ta: "அமர்வுக்கு முன் தோல் உணர்திறன் மற்றும் வெப்பத் தாங்கும் தன்மையைப் பற்றி மருத்துவரிடம் தெரிவியுங்கள்.",
+    {
+      id: "bach-flower-note",
+      title: { en: "Bach Flower Remedies", ta: "பாக் மலர் தீர்வுகள்" },
+      summary: {
+        en: "Gentle flower-essence consultations offered as a complementary practice for everyday emotional wellness. Not a substitute for mental healthcare.",
+        ta: "அன்றாட மனநல ஆதரவிற்கான மென்மையான துணை ஆலோசனை முறை. இது மருத்துவ மனநல சிகிச்சைக்கு மாற்று அல்ல.",
+      },
+      precaution: {
+        en: "Anyone experiencing severe distress or taking psychiatric medication should consult a qualified doctor.",
+        ta: "கடுமையான மன உளைச்சல் அல்லது மருந்துகள் எடுத்துக்கொள்பவர்கள் தகுதியான மருத்துவரை அணுக வேண்டும்.",
+      },
     },
-  },
-  {
-    id: "bach-flower-note",
-    title: { en: "Bach Flower Remedies", ta: "பாக் மலர் தீர்வுகள்" },
-    summary: {
-      en: "Gentle flower-essence consultations offered as a complementary practice for everyday emotional wellness. Not a substitute for mental healthcare.",
-      ta: "அன்றாட மனநல ஆதரவிற்கான மென்மையான துணை ஆலோசனை முறை. இது மருத்துவ மனநல சிகிச்சைக்கு மாற்று அல்ல.",
+    {
+      id: "eft-note",
+      title: { en: "EFT Tapping Therapy", ta: "EFT டாப்பிங் சிகிச்சை" },
+      summary: {
+        en: "Emotional Freedom Techniques involves gentle fingertip tapping on specific points as a mind-body relaxation practice.",
+        ta: "மன-உடல் தளர்வுப் பயிற்சியாகக் குறிப்பிட்ட புள்ளிகளில் விரல்களால் மென்மையாகத் தட்டும் EFT முறை.",
+      },
+      precaution: {
+        en: "Individual experiences vary; use as supportive wellness alongside appropriate professional care.",
+        ta: "தனிப்பட்ட அனுபவங்கள் மாறுபடும்; இதனைத் தகுந்த மருத்துவப் பராமரிப்புடன் இணைந்த ஆதரவாகப் பயன்படுத்தவும்.",
+      },
     },
-    precaution: {
-      en: "Anyone experiencing severe distress or taking psychiatric medication should consult a qualified doctor.",
-      ta: "கடுமையான மன உளைச்சல் அல்லது மருந்துகள் எடுத்துக்கொள்பவர்கள் தகுதியான மருத்துவரை அணுக வேண்டும்.",
+    {
+      id: "herbal-products-note",
+      title: { en: "Herbal Wellness Products", ta: "மூலிகை நல்வாழ்வுத் தயாரிப்புகள்" },
+      summary: {
+        en: "External-use herbal preparations including Khuzama Body Soak, Onion Herbals oils, hair wash powder, and henna offered through the clinic.",
+        ta: "குஸாமா குளியல் உப்பு, வெங்காய மூலிகை எண்ணெய்கள், கூந்தல் கழுவும் பொடி மற்றும் மருதாணி போன்ற வெளிப்புற தயாரிப்புகள்.",
+      },
+      precaution: {
+        en: "Always patch-test external oils or powders before regular use and enquire about suitability if you have allergies.",
+        ta: "தொடர்ந்து பயன்படுத்துவதற்கு முன் சிறிய அளவு தோலில் பரிசோதித்து, ஒவ்வாமை இருந்தால் மருத்துவரிடம் விசாரிக்கவும்.",
+      },
     },
-  },
-  {
-    id: "eft-note",
-    title: { en: "EFT Tapping Therapy", ta: "EFT டாப்பிங் சிகிச்சை" },
-    summary: {
-      en: "Emotional Freedom Techniques involves gentle fingertip tapping on specific points as a mind-body relaxation practice.",
-      ta: "மன-உடல் தளர்வுப் பயிற்சியாகக் குறிப்பிட்ட புள்ளிகளில் விரல்களால் மென்மையாகத் தட்டும் EFT முறை.",
-    },
-    precaution: {
-      en: "Individual experiences vary; use as supportive wellness alongside appropriate professional care.",
-      ta: "தனிப்பட்ட அனுபவங்கள் மாறுபடும்; இதனைத் தகுந்த மருத்துவப் பராமரிப்புடன் இணைந்த ஆதரவாகப் பயன்படுத்தவும்.",
-    },
-  },
-  {
-    id: "herbal-products-note",
-    title: { en: "Herbal Wellness Products", ta: "மூலிகை நல்வாழ்வுத் தயாரிப்புகள்" },
-    summary: {
-      en: "External-use herbal preparations including Khuzama Body Soak, Onion Herbals oils, hair wash powder, and henna offered through the clinic.",
-      ta: "குஸாமா குளியல் உப்பு, வெங்காய மூலிகை எண்ணெய்கள், கூந்தல் கழுவும் பொடி மற்றும் மருதாணி போன்ற வெளிப்புற தயாரிப்புகள்.",
-    },
-    precaution: {
-      en: "Always patch-test external oils or powders before regular use and enquire about suitability if you have allergies.",
-      ta: "தொடர்ந்து பயன்படுத்துவதற்கு முன் சிறிய அளவு தோலில் பரிசோதித்து, ஒவ்வாமை இருந்தால் மருத்துவரிடம் விசாரிக்கவும்.",
-    },
-  },
-];
+  ];
 
 export const trainingEnquirySteps: ProcessStep[] = [
   {
@@ -201,8 +201,8 @@ export const contactFaqs: GuideFaq[] = [
       ta: "மதுரையில் நிஷா அக்குபஞ்சர் கிளினிக் சரியாக எங்கே உள்ளது?",
     },
     answer: {
-      en: "The clinic is located in Iyer Bungalow, near 12 O'Clock Biryani Shop, Madurai, Tamil Nadu, India. You can open the map link on this page for directions.",
-      ta: "இந்த மையம் மதுரை, தமிழ்நாட்டில் உள்ள ஐயர் பங்களாவில், 12 O'Clock பிரியாணி கடை அருகில் அமைந்துள்ளது. வழிகாட்டலுக்கு இந்தப் பக்கத்தில் உள்ள வரைபட இணைப்பைப் பயன்படுத்தவும்.",
+      en: "The clinic is located in Iyyer Bungalow, near EB Colony Main Road, S.S. Colony, Arasaradi, Madurai, Tamil Nadu, India. You can open the map link on this page for directions.",
+      ta: "இந்த மையம் மதுரை, தமிழ்நாட்டில் உள்ள ஐயர் பங்களாவில், EB காலனி மெயின் ரோடு, எஸ்.எஸ். காலனி, அரசரடி அமைந்துள்ளது. வழிகாட்டலுக்கு இந்தப் பக்கத்தில் உள்ள வரைபட இணைப்பைப் பயன்படுத்தவும்.",
     },
   },
   {

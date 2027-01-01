@@ -17,7 +17,7 @@ export const translations = {
     },
     footer: {
       description:
-        "Acupuncture, complementary wellness therapies and practitioner training in Iyer Bungalow, Madurai.",
+        "Acupuncture, complementary wellness therapies and practitioner training in Iyyer Bungalow, Madurai.",
       quickLinks: "Quick Links",
       clinicHours: "Clinic Hours",
       visitClinic: "Visit Our Clinic",
@@ -81,7 +81,7 @@ export const translations = {
       heroDescription1:
         "Traditional therapeutic knowledge, individual attention and complementary wellness approaches come together at Nisha Acupuncture Clinic & NTC Therapy Centre.",
       heroDescription2:
-        "Located in Iyer Bungalow, Madurai, our clinic offers therapeutic services and educational opportunities focused on individual needs.",
+        "Located in Iyyer Bungalow, Madurai, our clinic offers therapeutic services and educational opportunities focused on individual needs.",
       heroPrimaryCta: "Explore Our Therapies",
       heroSecondaryCta: "Contact Our Clinic",
       statExperience: "Years of Experience",
@@ -148,7 +148,7 @@ export const translations = {
       imageCaptionEyebrow: "Nisha Acupuncture Clinic",
       imageCaptionTitle: "Traditional therapies. Individual attention.",
       centreLabel: "Our Centre",
-      centreLocation: "Madurai · Iyer Bungalow",
+      centreLocation: "Madurai · Iyyer Bungalow",
       listEyebrow: "Our Therapies",
       listTitle: "Complementary care for individual needs",
       listDescription:
@@ -218,8 +218,8 @@ export const translations = {
       hoursEyebrow: "Opening Hours",
       openDays: "Open: Sat – Thu",
       weeklyHoliday: "Weekly Holiday: Friday",
-      mapTitle: "Clinic Location — Iyer Bungalow, Madurai",
-      mapLandmark: "Landmark: Near 12 O'Clock Biryani Shop",
+      mapTitle: "Clinic Location — Iyyer Bungalow, Madurai",
+      mapLandmark: "Landmark: Near EB Colony Main Road, S.S. Colony, Arasaradi",
       mapIframeTitle: "Nisha Acupuncture Clinic Location Map",
       enquiryEyebrow: "Direct Enquiries",
       enquiryTitle: "Choose your enquiry type",
@@ -451,7 +451,7 @@ export const translations = {
       openDays: "திறப்பு: சனி – வியாழன்",
       weeklyHoliday: "வார விடுமுறை: வெள்ளிக்கிழமை",
       mapTitle: "மைய அமைவிடம் — ஐயர் பங்களா, மதுரை",
-      mapLandmark: "அடையாளம்: 12 O'Clock பிரியாணி கடை அருகில்",
+      mapLandmark: "அடையாளம்: EB காலனி மெயின் ரோடு, எஸ்.எஸ். காலனி, அரசரடி",
       mapIframeTitle: "நிஷா அக்குபஞ்சர் கிளினிக் வரைபடம்",
       enquiryEyebrow: "நேரடி விசாரணைகள்",
       enquiryTitle: "விசாரணை வகையைத் தேர்ந்தெடுக்கவும்",

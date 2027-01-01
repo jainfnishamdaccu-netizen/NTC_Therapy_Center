@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-A responsive, bilingual clinic website for Nisha Acupuncture Clinic & NTC Therapy Centre (NTC), located in Iyer Bungalow, Madurai, Tamil Nadu.
+A responsive, bilingual clinic website for Nisha Acupuncture Clinic & NTC Therapy Centre (NTC), located in Iyyer Bungalow, Madurai, Tamil Nadu.
 
 The website is designed to introduce the clinic, present its practitioner and wellness services, promote educational training programmes, and help visitors contact the clinic through WhatsApp or phone.
 
@@ -10,7 +10,7 @@ The website is designed to introduce the clinic, present its practitioner and we
 **Practitioner:** Dr. M. Jainfnisha  
 **Developer:** Silsila Digital  
 **Domain:** https://ntctherapycenter.in  
-**Location:** Iyer Bungalow, Madurai, Tamil Nadu, India  
+**Location:** Iyyer Bungalow, Madurai, Tamil Nadu, India  
 **Project Type:** Freelance Website Development  
 **Project Budget:** ₹4,000
 
@@ -118,9 +118,9 @@ The website is designed to introduce the clinic, present its practitioner and we
 
 **Experience:** 18 years
 
-**Location:** Iyer Bungalow, Madurai, Tamil Nadu
+**Location:** Iyyer Bungalow, Madurai, Tamil Nadu
 
-**Landmark:** Near 12 O'Clock Biryani Shop
+**Landmark:** Near EB Colony Main Road, S.S. Colony, Arasaradi
 
 **Contact:** 9688418786
 

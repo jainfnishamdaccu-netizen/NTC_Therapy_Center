@@ -23,8 +23,8 @@ export const venturesSectionCopy = {
     ta: "சிகிச்சை, கல்வி மற்றும் நல்வாழ்வின் ஆறு முயற்சிகள்",
   },
   description: {
-    en: "Explore the six complementary initiatives led by Dr. M. Zainab Nisha, M.D. (Acu) — uniting traditional clinical care, practitioner training, herbal products, Tamil publications, and holistic wellness frameworks.",
-    ta: "பாரம்பரிய சிகிச்சை, பயிற்சி, மூலிகை தயாரிப்புகள், தமிழ் நூல்கள் மற்றும் முழுமையான நல்வாழ்வு முறைகளை ஒருங்கிணைக்கும் டாக்டர் எம். ஜைனப் நிஷா அவர்களின் ஆறு முயற்சிகள்.",
+    en: "Explore the six complementary initiatives led by Dr. M. Jainfnisha, M.D. (Acu) — uniting traditional clinical care, practitioner training, herbal products, Tamil publications, and holistic wellness frameworks.",
+    ta: "பாரம்பரிய சிகிச்சை, பயிற்சி, மூலிகை தயாரிப்புகள், தமிழ் நூல்கள் மற்றும் முழுமையான நல்வாழ்வு முறைகளை ஒருங்கிணைக்கும் டாக்டர் எம். ஜைன்ஃப்நிஷா அவர்களின் ஆறு முயற்சிகள்.",
   },
 } as const;
 
@@ -107,8 +107,8 @@ export const ventures: VentureItem[] = [
       ta: "தமிழ் வெளியீடுகள்",
     },
     description: {
-      en: "Educational Tamil books authored by Dr. M. Zainab Nisha, M.D. (Acu), including Hijama (₹120) and Salt: The Hidden Healer.",
-      ta: "டாக்டர் எம். ஜைனப் நிஷா, M.D. (Acu) எழுதிய கல்வி சார்ந்த தமிழ் நூல்கள்: ஹிஜாமா (₹120) மற்றும் உப்பு: மறைந்திருக்கும் இயற்கை சிகிச்சை ஆற்றல்.",
+      en: "Educational Tamil books authored by Dr. M. Jainfnisha, M.D. (Acu), including Hijama (₹120) and Salt: The Hidden Healer.",
+      ta: "டாக்டர் எம். ஜைன்ஃப்நிஷா, M.D. (Acu) எழுதிய கல்வி சார்ந்த தமிழ் நூல்கள்: ஹிஜாமா (₹120) மற்றும் உப்பு: மறைந்திருக்கும் இயற்கை சிகிச்சை ஆற்றல்.",
     },
     brandMark: "BOOKS",
     href: "/#books",

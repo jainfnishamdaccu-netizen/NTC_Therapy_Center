@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     template: "%s | Nisha Acupuncture Clinic",
   },
   description:
-    "Nisha Acupuncture Clinic & NTC Therapy Centre, Iyer Bungalow, Madurai. Explore acupuncture, cupping therapy, holistic wellness services and professional training programs with Dr. M. Jainfnisha.",
+    "Nisha Acupuncture Clinic & NTC Therapy Centre, Iyyer Bungalow, Madurai. Explore acupuncture, cupping therapy, holistic wellness services and professional training programs with Dr. M. Jainfnisha.",
   keywords: [
     "Nisha Acupuncture Clinic",
     "NTC Therapy Centre Madurai",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "Holistic Therapy in Madurai",
     "Acupuncture Training in Madurai",
     "Dr. M. Jainfnisha",
-    "Iyer Bungalow Madurai",
+    "Iyyer Bungalow Madurai",
   ],
   authors: [{ name: clinicInfo.name }],
   applicationName: clinicInfo.name,
@@ -93,10 +93,16 @@ const structuredData = {
       image: `${clinicInfo.domain}${clinicInfo.logo.src}`,
       address: {
         "@type": "PostalAddress",
-        streetAddress: `${clinicInfo.location.area}, ${clinicInfo.location.landmark}`,
+        streetAddress: "Iyyer Bungalow, EB Colony Main Road, S.S. Colony, Arasaradi",
         addressLocality: clinicInfo.location.city,
         addressRegion: clinicInfo.location.state,
+        postalCode: "625017",
         addressCountry: "IN",
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 9.9667348,
+        longitude: 78.1354478,
       },
       openingHoursSpecification: [
         {
@@ -114,7 +120,7 @@ const structuredData = {
         },
       ],
       description:
-        "Acupuncture, cupping therapy, complementary wellness services and training programmes in Iyer Bungalow, Madurai, led by Dr. M. Jainfnisha, M.D. (Acu).",
+        "Acupuncture, cupping therapy, complementary wellness services and training programmes in Iyyer Bungalow, Madurai, led by Dr. M. Jainfnisha, M.D. (Acu).",
     },
     {
       "@type": "Person",

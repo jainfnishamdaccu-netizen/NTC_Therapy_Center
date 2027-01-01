@@ -32,10 +32,10 @@ export const whatsappLinks = {
     ),
   book: (bookTitle: string) =>
     buildWhatsAppUrl(
-      `Hello, I would like to enquire about purchasing / availability of the Tamil book "${bookTitle}" by Dr. Zainab Nisha from Nisha Acupuncture Clinic & NTC Therapy Centre.`
+      `Hello, I would like to enquire about purchasing / availability of the Tamil book "${bookTitle}" by Dr. M. Jainfnisha from Nisha Acupuncture Clinic & NTC Therapy Centre.`
     ),
   venture: (ventureName: string) =>
     buildWhatsAppUrl(
-      `Hello, I would like to enquire about ${ventureName} by Dr. Zainab Nisha / Nisha Acupuncture Clinic & NTC Therapy Centre.`
+      `Hello, I would like to enquire about ${ventureName} by Dr. M. Jainfnisha / Nisha Acupuncture Clinic & NTC Therapy Centre.`
     ),
 };

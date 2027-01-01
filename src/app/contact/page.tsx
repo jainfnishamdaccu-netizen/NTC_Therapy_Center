@@ -7,7 +7,7 @@ import { contactFaqs } from "@/data/pageExpansions";
 export const metadata: Metadata = {
   title: "Contact & Appointments Madurai",
   description:
-    "Visit Nisha Acupuncture Clinic at Iyer Bungalow, Near 12 O'Clock Biryani Shop, Madurai. Call/WhatsApp +91 96884 18786. Open 10 AM–10 PM (Fri holiday).",
+    "Visit Nisha Acupuncture Clinic at Iyyer Bungalow, Near EB Colony Main Road, S.S. Colony, Arasaradi, Madurai. Call/WhatsApp +91 96884 18786. Open 10 AM–10 PM (Fri holiday).",
   alternates: {
     canonical: "/contact",
   },
