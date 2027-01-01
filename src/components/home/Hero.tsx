@@ -152,7 +152,7 @@ export default function Hero() {
               </div>
               <div>
                 <strong className="block text-lg font-bold lg:text-2xl">
-                  10 AMâ€“10 PM
+                  10 AM–10 PM
                 </strong>
                 <span className="mt-0.5 block text-xs text-white/80 lg:text-sm">
                   {dict.home.statDaysLabel}

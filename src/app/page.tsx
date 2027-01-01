@@ -4,6 +4,8 @@ import SectionDivider from "@/components/ui/SectionDivider";
 import AboutPreview from "@/components/home/AboutPreview";
 import ClinicVideos from "@/components/home/ClinicVideos";
 import ServicesPreview from "@/components/home/ServicesPreview";
+import BooksSection from "@/components/books/BooksSection";
+import VenturesSection from "@/components/home/VenturesSection";
 import TrainingPreview from "@/components/home/TrainingPreview";
 import ConsultationSteps from "@/components/home/ConsultationSteps";
 import FaqSection from "@/components/shared/FaqSection";
@@ -45,6 +47,8 @@ export default function HomePage() {
       <AboutPreview />
       <ClinicVideos />
       <ServicesPreview />
+      <BooksSection />
+      <VenturesSection />
       <TrainingPreview />
       <ConsultationSteps />
       <FaqSection />
