@@ -120,7 +120,7 @@ export const books: BookItem[] = [
         ta: "மாற்று சிகிச்சை கற்போர் மற்றும் பயிற்சியாளர்களுக்குப் பயனுள்ள கல்வி ஆதாரம்.",
       },
     ],
-    seoTitle: "Hijama Cupping Therapy Book in Tamil | Dr. M. Jainfnisha",
+    seoTitle: "Hijama & Cupping Therapy – Tamil Book",
     priceDisplay: {
       en: "₹120",
       ta: "₹120",
@@ -210,7 +210,7 @@ export const books: BookItem[] = [
         ta: "நல்வாழ்வு கற்போர் மற்றும் பொது வாசகர்களுக்கான கல்வி சார்ந்த தமிழ் நூல்.",
       },
     ],
-    seoTitle: "Salt: The Hidden Healer (உப்பு) Tamil Book | Dr. M. Jainfnisha",
+    seoTitle: "Salt: The Hidden Healer – Tamil Book",
     seoDescription:
       "Discover Salt: The Hidden Healer (உப்பு: மறைந்திருக்கும் இயற்கை சிகிச்சை ஆற்றல்) by Dr. M. Jainfnisha, M.D. (Acu), a Tamil guide to naturopathy and acupuncture.",
     whatsappTitle:
